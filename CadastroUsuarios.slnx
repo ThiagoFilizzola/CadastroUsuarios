@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CadastroUsuarios.Tests/CadastroUsuarios.Tests.csproj" Id="86de2ad3-db0a-4406-8c9c-cb9990ae40c6" />
+  <Project Path="CadastroUsuarios/CadastroUsuarios.csproj" />
+  <Project Path="EmailService/EmailService.csproj" Id="efdcd843-5902-41d7-b8ba-e5c6e6c0a50f" />
+</Solution>
